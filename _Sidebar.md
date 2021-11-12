@@ -1,8 +1,8 @@
 <ul>
   <li><a href="#">About</a>
     <ul>
-      <li><a href="">Team</li>
       <li><a href="">Summary of the project</li>
+      <li><a href="">Team</li>
     </ul>
   </li>
   <li><a href="">Technical overview</a>
