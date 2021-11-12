@@ -1,8 +1,8 @@
 <ul>
   <li><a href="https://github.com/SMTashev20/Physics_Project/wiki/About">About</a>
     <ul>
-      <li><a href="">Summary of the project</li>
-      <li><a href="">Team</li>
+      <li><a href="https://github.com/SMTashev20/Physics_Project/wiki/About">Summary of the project</li>
+      <li><a href="https://github.com/SMTashev20/Physics_Project/wiki/About">Team</li>
     </ul>
   </li>
   <li><a href="">Technical overview</a>
