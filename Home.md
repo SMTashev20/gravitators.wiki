@@ -4,26 +4,26 @@
 <h2>Table of content: </h2>
 
 <ul>
-  <li><a href="#">About</a>
+  <li><a href="https://github.com/SMTashev20/Physics_Project/wiki/About">About</a>
     <ul>
-      <li><a href="">Summary of the project</li>
-      <li><a href="">About the team</li>
+      <li>Summary of the project</li>
+      <li>About the team</li>
     </ul>
   </li>
   <li><a href="">Technical overview</a>
     <ul>
-    	<li><a href="">General concept</li>
-        <li><a href="">Function overview</li>
-        <li><a href="">Quality Assurance and Testing</li>
-        <li><a href="">Blockschemes</li>
+    	<li>General concept</li>
+        <li>Function overview</li>
+        <li>Quality Assurance and Testing</li>
+        <li>Blockschemes</li>
     </ul>
   </li>
-  <li><a href="">Conclusion</a></li>
-  <li><a href="">Documentation</a></li>
+  <li>Conclusion</a></li>
+  <li>Documentation</a></li>
   <ul>
-    	<li><a href="">Documentation</li>
-        <li><a href="">Presntation</li>
-        <li><a href="">QA documentation</li>
+    	<li>Documentation</li>
+        <li>Presntation</li>
+        <li>QA documentation</li>
     </ul>
   <li><a href="">How to download</a></li>
 </ul>
