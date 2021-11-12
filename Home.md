@@ -18,7 +18,6 @@
         <li>Blockschemes</li>
     </ul>
   </li>
-  <li><a href="">Conclusion</a></li>
   <li><a href="">Documentation</a></li>
   <ul>
     	<li>Documentation</li>
@@ -26,4 +25,5 @@
         <li>QA documentation</li>
     </ul>
   <li><a href="">How to download</a></li>
+  <li><a href="">Conclusion</a></li>
 </ul>
