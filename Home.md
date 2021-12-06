@@ -18,7 +18,7 @@
         <li>Blockschemes</li>
     </ul>
   </li>
-  <li><a href="">Documentation</a></li>
+  <li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">Documentation</a></li>
   <ul>
     	<li>Documentation</li>
         <li>Presntation</li>
