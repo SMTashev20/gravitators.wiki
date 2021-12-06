@@ -13,7 +13,6 @@
         <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Blockschemes</li>
     </ul>
   </li>
-  <li><a href="">Conclusion</a></li>
   <li><a href="">Documentation</a></li>
   <ul>
     	<li><a href="">Documentation</li>
