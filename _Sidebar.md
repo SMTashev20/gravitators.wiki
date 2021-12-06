@@ -5,12 +5,12 @@
       <li><a href="https://github.com/SMTashev20/Physics_Project/wiki/About">Team</li>
     </ul>
   </li>
-  <li><a href="">Technical overview</a>
+  <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Technical overview</a>
     <ul>
-    	<li><a href="">General concept</li>
-        <li><a href="">Function overview</li>
-        <li><a href="">Quality Assurance and Testing</li>
-        <li><a href="">Blockschemes</li>
+    	<li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">General concept</li>
+        <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Function overview</li>
+        <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Quality Assurance and Testing</li>
+        <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Blockschemes</li>
     </ul>
   </li>
   <li><a href="">Conclusion</a></li>
