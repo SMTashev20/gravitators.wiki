@@ -10,7 +10,7 @@
       <li>About the team</li>
     </ul>
   </li>
-  <li><a href="">Technical overview</a>
+  <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Technical overview</a>
     <ul>
     	<li>General concept</li>
         <li>Function overview</li>
