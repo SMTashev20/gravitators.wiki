@@ -24,6 +24,6 @@
         <li>Presntation</li>
         <li>QA documentation</li>
     </ul>
-  <li><a href="">How to download</a></li>
+  <li><a href="https://github.com/SMTashev20/gravitators/wiki/How-to-download">How to download</a></li>
   <li><a href="">Conclusion</a></li>
 </ul>
