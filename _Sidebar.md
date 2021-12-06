@@ -13,11 +13,11 @@
         <li><a href="https://github.com/SMTashev20/gravitators/wiki/Technical-overview">Blockschemes</li>
     </ul>
   </li>
-  <li><a href="">Documentation</a></li>
+  <li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">Documentation</a></li>
   <ul>
-    	<li><a href="">Documentation</li>
-        <li><a href="">Presntation</li>
-        <li><a href="">QA documentation</li>
+    	<li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">Documentation</li>
+        <li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">Presntation</li>
+        <li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">QA documentation</li>
     </ul>
   <li><a href="">How to download</a></li>
 </ul>
