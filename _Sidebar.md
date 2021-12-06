@@ -19,5 +19,5 @@
         <li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">Presntation</li>
         <li><a href="https://github.com/SMTashev20/gravitators/wiki/Documentation">QA documentation</li>
     </ul>
-  <li><a href="">How to download</a></li>
+  <li><a href="https://github.com/SMTashev20/gravitators/wiki/How-to-download">How to download</a></li>
 </ul>
