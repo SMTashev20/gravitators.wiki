@@ -1,0 +1,1 @@
+We created a C++ application that helps students to learn and practise physics and more especially mechanics. Also, we have Doxygen, Word documentation and manually tested cases in our QA documentation. Our application consists of Quizzes, Formula List, Exercises and calculators for 7 fields of mechanics.
