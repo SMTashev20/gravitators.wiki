@@ -1,6 +1,6 @@
 ## General concept
 > This is a C++ application about practising and learning Physics and more especially mechanics. We have quizzes, exercises, calculators and demonstration of uniform acceleration in the name of Tower Of Pizza. 
-## Function overview
+## Function Overview
 ### Table of functions
 | | | | | | | | |
 |-|-|-|-|-|-|-|-|
